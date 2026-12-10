@@ -109,7 +109,14 @@ URLs match the old Squarespace site: `/projects/`, `/<slug>/` per project, `/abo
 
 1. Put WebP images in `assets/img/projects/<slug>/` and choose a `thumb` image.
 2. Create `content/projects/<slug>.json` (follow an existing one) and `<slug>.html`
-   (description: paragraphs, then the role and collaboration blocks in the same style as
-   the others).
+   (description: paragraphs, then the role and collaboration blocks). Use this exact
+   heading style (Andrew's choice, 2026-12-10; all projects now match it):
+   ```html
+   <p></p>
+   <p><em>role</em><br>Designer<br>Animator</p>
+   <p></p>
+   <p><em>collaboration</em><br><a target="_blank" href="https://…">NAME IN CAPS</a>—Role | Role<br>…</p>
+   <p></p>
+   ```
 3. Add the slug to `content/projects.json`. The newest projects go first.
 4. `python3 build.py --serve`, check the page and grid, then commit.
