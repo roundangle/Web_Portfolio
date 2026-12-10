@@ -1,0 +1,71 @@
+{
+  "title": "ROBIN HOOD—Times Square Takeover",
+  "thumbnail": "assets/img/projects/robin-hood-times-square-takeover/thumb.webp",
+  "squarespace_url": "https://www.roundangle.tv/robin-hood-times-square-takeover/",
+  "items": [
+    {
+      "type": "image",
+      "src": "assets/img/projects/robin-hood-times-square-takeover/001_RHTS_2020_0003.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/robin-hood-times-square-takeover/002_RH20_Mockkup_Reuters_v2005021034.webp"
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/robin-hood-times-square-takeover/003_RH20_Mockkup_Reuters-Lobby_v2005021034.webp",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/robin-hood-times-square-takeover/004_RH20_Mockkup_Nasdaq_v2005021034.webp",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/robin-hood-times-square-takeover/005_RHTS_2020_0000.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/robin-hood-times-square-takeover/006_RHTS_2020_0001.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/robin-hood-times-square-takeover/007_RH20_Mockkup_Nasdaq-Rueters_v2005021034.webp",
+      "width": 1440,
+      "height": 1131
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/robin-hood-times-square-takeover/008_RHTS_2020_0002.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/robin-hood-times-square-takeover/009_RHTS_2020_0004.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/robin-hood-times-square-takeover/010_RHTS_2020_0005.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/robin-hood-times-square-takeover/011_RHTS_2020_0006.webp",
+      "width": 1500,
+      "height": 750
+    }
+  ]
+}

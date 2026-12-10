@@ -1,0 +1,48 @@
+{
+  "title": "IAB—Annual Leadership Meeting (ALM)2021",
+  "thumbnail": "assets/img/projects/iab-alm-2021/thumb.webp",
+  "squarespace_url": "https://www.roundangle.tv/iab-alm-2021/",
+  "items": [
+    {
+      "type": "image",
+      "src": "assets/img/projects/iab-alm-2021/001_IAB21_CaseStudy_portfolio_aspect-0-00-00-29.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "video",
+      "embed": "https://framerate.tv/embed/1a8ed393-c399-4e57-b54d-8b7dc6fd554b?primary_color=%23ffffff&track_color=%23ffffff&theme=minimal&wmode=opaque",
+      "aspect": "1920/1080"
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/iab-alm-2021/003_IAB21_CaseStudy-0-00-07-13.webp",
+      "width": 1500,
+      "height": 844
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/iab-alm-2021/004_IAB21_CaseStudy-0-00-10-06.webp",
+      "width": 1500,
+      "height": 844
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/iab-alm-2021/005_IAB21_CaseStudy-0-00-18-05.webp",
+      "width": 1500,
+      "height": 844
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/iab-alm-2021/006_IAB21_CaseStudy-0-00-22-29.webp",
+      "width": 1500,
+      "height": 844
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/iab-alm-2021/007_IAB21_CaseStudy-0-00-25-29.webp",
+      "width": 1500,
+      "height": 844
+    }
+  ]
+}

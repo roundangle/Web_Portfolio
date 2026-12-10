@@ -1,0 +1,431 @@
+{
+  "title": "ROBIN HOOD—Big Benefit 2024",
+  "thumbnail": "assets/img/projects/rhbb24/thumb.webp",
+  "squarespace_url": "https://www.roundangle.tv/rhbb24/",
+  "items": [
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/001_RHBB24_0001_20240513_RH_Benefit_696.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "video",
+      "embed": "https://framerate.tv/embed/16569811-bb0a-4782-8cb8-673fc9314f4e?primary_color=%23ffffff&track_color=%23ffffff&theme=minimal&wmode=opaque",
+      "aspect": "1920/1080"
+    },
+    {
+      "type": "video",
+      "embed": "https://framerate.tv/embed/197607dd-05fa-4ecf-83b8-174af6b7a5a9?primary_color=%23ffffff&track_color=%23ffffff&theme=minimal&wmode=opaque",
+      "aspect": "1920/1080"
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/004_RHBB24_0003_IMG_3455.webp",
+      "width": 1500,
+      "height": 1125
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/005_RHBB24_0004_IMG_3464.webp",
+      "width": 1500,
+      "height": 1125
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/006_RHBB24_0005_IMG_3468.webp",
+      "width": 1500,
+      "height": 678
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/007_RHBB24_0006_IMG_3474.webp",
+      "width": 1500,
+      "height": 1125
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/008_RHBB24_0007_IMG_3471.webp",
+      "width": 1500,
+      "height": 1125
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/009_RHBB24_0008_IMG_3478.webp",
+      "width": 1500,
+      "height": 1125
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/010_RHBB24_0009_IMG_3506.webp",
+      "width": 1500,
+      "height": 1125
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/011_RHBB24_0010_IMG_3507.webp",
+      "width": 1500,
+      "height": 889
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/012_RHBB24_0011_IMG_3509.webp",
+      "width": 1500,
+      "height": 2000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/013_RHBB24_0012_IMG_3510.webp",
+      "width": 1500,
+      "height": 1125
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/014_RHBB24_0013_IMG_3511.webp",
+      "width": 1500,
+      "height": 2000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/015_RHBB24_0014_20240513_RH_Benefit_695.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/016_RHBB24_0015__DSC3045.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/017_RHBB24_0016__DSC4853.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/018_RHBB24_0017__DSC3063.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/019_RHBB24_0018_20240513_RH_Benefit_335.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/020_RHBB24_0019_20240513_RH_Benefit_331.webp",
+      "width": 1500,
+      "height": 2250
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/021_RHBB24_0020_20240513_RH_Benefit_140.webp",
+      "width": 1500,
+      "height": 929
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/022_RHBB24_0021_20240513_RH_Benefit_348.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/023_RHBB24_0022_20240513_RH_Benefit_353.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/024_RHBB24_0023_20240513_RH_Benefit_354.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/025_RHBB24_0024_20240513_RH_Benefit_460.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/026_RHBB24_0025_20240513_RH_Benefit_491.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/027_RHBB24_0026_20240513_RH_Benefit_394.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/028_RHBB24_0027__DSC1581.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/029_RHBB24_0028__DSC1579.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/030_RHBB24_0029__DSC2283.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/031_RHBB24_0030_20240513_RH_Benefit_143.webp",
+      "width": 1500,
+      "height": 1001
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/032_RHBB24_0031_20240513_RH_Benefit_180.webp",
+      "width": 1500,
+      "height": 935
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/033_RHBB24_0032__DSC3316.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/034_RHBB24_0033_20240513_RH_Benefit_507.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/035_RHBB24_0034_20240513_RH_Benefit_236.webp",
+      "width": 1500,
+      "height": 946
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/036_RHBB24_0035__DSC4374.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/037_RHBB24_0036_20240513_RH_Benefit_245.webp",
+      "width": 1500,
+      "height": 934
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/038_RHBB24_0037_20240513_RH_Benefit_238.webp",
+      "width": 1500,
+      "height": 885
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/039_RHBB24_0038_20240513_RH_Benefit_511.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/040_RHBB24_0039_20240513_RH_Benefit_167.webp",
+      "width": 1500,
+      "height": 964
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/041_RHBB24_0040_20240513_RH_Benefit_509.webp",
+      "width": 1500,
+      "height": 1066
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/042_RHBB24_0041__DSC3317.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/043_RHBB24_0042_20240513_RH_Benefit_165.webp",
+      "width": 1500,
+      "height": 964
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/044_RHBB24_0043_20240513_RH_Benefit_154.webp",
+      "width": 1500,
+      "height": 928
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/045_RHBB24_0044_20240513_RH_Benefit_499.webp",
+      "width": 1500,
+      "height": 1007
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/046_RHBB24_0045__DSC3995.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/047_RHBB24_0046_20240513_RH_Benefit_602.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/048_RHBB24_0047_20240513_RH_Benefit_243.webp",
+      "width": 1500,
+      "height": 1982
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/049_RHBB24_0048_20240513_RH_Benefit_545.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/050_RHBB24_0049_20240513_RH_Benefit_578.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/051_RHBB24_0050_20240513_RH_Benefit_263.webp",
+      "width": 1500,
+      "height": 936
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/052_RHBB24_0051_20240513_RH_Benefit_199.webp",
+      "width": 1500,
+      "height": 996
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/053_RHBB24_0052__DSC4507.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/054_RHBB24_0053_20240513_RH_Benefit_607.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/056_RHBB24_0056__DSC1944.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/057_RHBB24_0057_20240513_RH_Benefit_020.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/058_RHBB24_0058_20240513_RH_Benefit_187.webp",
+      "width": 1500,
+      "height": 976
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/059_RHBB24_0059__DSC3757.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/060_RHBB24_0060__DSC3789.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/061_RHBB24_0061__DSC3879.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/063_RHBB24_0063__DSC3586.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/064_RHBB24_0064__DSC3530.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/065_RHBB24_0065_20240513_RH_Benefit_514.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/066_RHBB24_0066__DSC1573.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/067_RHBB24_0067_20240513_RH_Benefit_639.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/068_RHBB24_0068_20240513_RH_Benefit_635.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/069_RHBB24_0069__DSC4719.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/070_RHBB24_0070__DSC4729.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/071_RHBB24_0071_20240513_RH_Benefit_629.webp",
+      "width": 1500,
+      "height": 1000
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/072_RHBB24_0072_20240513_RH_Benefit_659.webp",
+      "width": 1500,
+      "height": 999
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/rhbb24/073_RHBB24_0075__DSC1572.webp",
+      "width": 1500,
+      "height": 1000
+    }
+  ]
+}

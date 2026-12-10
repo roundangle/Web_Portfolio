@@ -1,0 +1,244 @@
+{
+  "title": "SUPER BOWL LIII—Halftime Show",
+  "thumbnail": "assets/img/projects/super-bowl-liii-halftime-show/thumb.webp",
+  "squarespace_url": "https://www.roundangle.tv/super-bowl-liii-halftime-show/",
+  "items": [
+    {
+      "type": "video",
+      "embed": "https://www.youtube.com/embed/zIwkhEqVq4s?t=8&wmode=opaque&enablejsapi=1",
+      "aspect": "854/480"
+    },
+    {
+      "type": "video",
+      "embed": "https://framerate.tv/embed/302fbe22-9f65-4c2e-a2c1-fbe9ca0b5ed4?primary_color=%23ffffff&track_color=%23ffffff&theme=minimal&wmode=opaque",
+      "aspect": "1920/960"
+    },
+    {
+      "type": "video",
+      "embed": "https://www.youtube.com/embed/qwrufTuG0lA?t=36&wmode=opaque&enablejsapi=1",
+      "aspect": "854/480"
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/004_SBHS_LIII_00000.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/005_SBHS_LIII_00001.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/006_SBHS_LIII_00002.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/007_SBHS_LIII_00003.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/008_SBHS_LIII_00004.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/009_SBHS_LIII_00005.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/010_SBHS_LIII_00006.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/011_SBHS_LIII_00007.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/012_SBHS_LIII_00008.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/013_SBHS_LIII_00010.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/014_SBHS_LIII_00011.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/015_SBHS_LIII_00012.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/016_SBHS_LIII_00013.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/017_SBHS_LIII_00014.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/018_SBHS_LIII_00015.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/019_SBHS_LIII_00016.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/020_SBHS_LIII_00017.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/021_SBHS_LIII_00018.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/022_SBHS_LIII_00019.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/023_SBHS_LIII_00020.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/024_SBHS_LIII_00021.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/025_SBHS_LIII_00022.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/026_SBHS_LIII_00023.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/027_SBHS_LIII_00024.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/028_SBHS_LIII_00026.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/029_SBHS_LIII_00027.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/030_SBHS_LIII_00028.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/031_SBHS_LIII_00029.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/032_SBHS_LIII_00030.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/033_SBHS_LIII_00032.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/034_SBHS_LIII_00036.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/035_SBHS_LIII_00037.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/036_SBHS_LIII_00038.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/037_SBHS_LIII_00039.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/038_SBHS_LIII_00040.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/039_SBHS_LIII_00041.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/super-bowl-liii-halftime-show/040_SBHS_LIII_00042.webp",
+      "width": 1500,
+      "height": 750
+    }
+  ]
+}

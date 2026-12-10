@@ -1,0 +1,101 @@
+{
+  "title": "NIKE—SNKRS Station",
+  "thumbnail": "assets/img/projects/nike-snkrs-station/thumb.webp",
+  "squarespace_url": "https://www.roundangle.tv/nike-snkrs-station/",
+  "items": [
+    {
+      "type": "image",
+      "src": "assets/img/projects/nike-snkrs-station/001_nike-snkrs-station-thumb.webp",
+      "width": 1000,
+      "height": 560
+    },
+    {
+      "type": "video",
+      "embed": "https://framerate.tv/embed/63133e38-63d7-45a1-b22e-ef1f040d3819?primary_color=%23ffffff&track_color=%23ffffff&theme=minimal&wmode=opaque",
+      "aspect": "1920/1920"
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/nike-snkrs-station/003_Nike-ZC-SNKRS_9115.webp",
+      "width": 1000,
+      "height": 662
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/nike-snkrs-station/004_SNKRS_Box_native_1600.webp",
+      "width": 1000,
+      "height": 667
+    },
+    {
+      "type": "video",
+      "embed": "https://framerate.tv/embed/a2acfd0b-2cef-4ff5-9bee-2abe58dd62da?primary_color=%23ffffff&track_color=%23ffffff&theme=minimal&wmode=opaque",
+      "aspect": "1920/1080"
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/nike-snkrs-station/006_evn_nikeAirMax_002.webp",
+      "width": 1000,
+      "height": 500
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/nike-snkrs-station/007_evn_nikeAirMax_003.webp",
+      "width": 1000,
+      "height": 500
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/nike-snkrs-station/008_evn_nikeAirMax_004.webp",
+      "width": 1000,
+      "height": 500
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/nike-snkrs-station/009_evn_nikeAirMax_005.webp",
+      "width": 1000,
+      "height": 500
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/nike-snkrs-station/010_evn_nikeAirMax_001.webp",
+      "width": 1000,
+      "height": 500
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/nike-snkrs-station/011_evn_nikeAirMax_006.webp",
+      "width": 1000,
+      "height": 500
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/nike-snkrs-station/012_evn_nikeAirMax_007.webp",
+      "width": 1000,
+      "height": 500
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/nike-snkrs-station/013_evn_nikeAirMax_008.webp",
+      "width": 1000,
+      "height": 500
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/nike-snkrs-station/014_evn_nikeAirMax_009.webp",
+      "width": 1000,
+      "height": 500
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/nike-snkrs-station/015_evn_nikeAirMax_010.webp",
+      "width": 1000,
+      "height": 500
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/nike-snkrs-station/016_evn_nikeAirMax_011.webp",
+      "width": 1000,
+      "height": 500
+    }
+  ]
+}

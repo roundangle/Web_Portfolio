@@ -1,0 +1,37 @@
+{
+  "title": "BON JOVI—Show Intro Hype Videos",
+  "thumbnail": "assets/img/projects/bon-jovi-show-intro/thumb.webp",
+  "squarespace_url": "https://www.roundangle.tv/bon-jovi-show-intro/",
+  "items": [
+    {
+      "type": "image",
+      "src": "assets/img/projects/bon-jovi-show-intro/001_JBJ_Intro_A-Begin_v01.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/bon-jovi-show-intro/002_JBJ_Intro_B-Skyline_v01.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/bon-jovi-show-intro/003_JBJ_Intro_C-Local_v01.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/bon-jovi-show-intro/004_JBJ_Intro_D-Venue_v01.webp",
+      "width": 1500,
+      "height": 750
+    },
+    {
+      "type": "image",
+      "src": "assets/img/projects/bon-jovi-show-intro/005_JBJ_Intro_E-OUT_v01.webp",
+      "width": 1500,
+      "height": 750
+    }
+  ]
+}
