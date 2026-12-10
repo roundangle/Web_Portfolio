@@ -13,17 +13,19 @@ Status log for moving www.roundangle.tv off Squarespace. Update it as steps are 
 
 ## Still to do
 
-- [ ] `git init`, create the GitHub repo (public on the free plan), push `main`
-- [ ] Repo Settings → Pages → Source: **GitHub Actions**; confirm the first deploy in the Actions tab
-- [ ] Review the GitHub-hosted version against the live site, page by page
-- [ ] Confirm where roundangle.tv's DNS is managed (believed to be GoDaddy)
+- [x] Pushed to GitHub: public repo `roundangle/Web_Portfolio`
+- [x] Repo Settings → Pages → Source: **GitHub Actions** (it was briefly on "Deploy from a branch", which added a harmless `CNAME` file to the repo)
+- [ ] Review the live site page by page (spot-checked 2026-12-10: all pages, images, embeds OK)
+- [x] DNS is managed at GoDaddy (nameservers ns53/ns54.domaincontrol.com)
 - [ ] Verify the domain in GitHub account settings → Pages (prevents domain takeover)
-- [ ] Add custom domain `www.roundangle.tv` in repo Pages settings
-- [ ] DNS: `www` CNAME → `<user>.github.io`; apex A records → GitHub Pages IPs (check
-      GitHub's current docs); leave the Google Workspace MX/SPF/DKIM/DMARC records untouched
-- [ ] Enforce HTTPS once GitHub issues the certificate
+- [x] Custom domain `www.roundangle.tv` set in repo Pages settings
+- [x] DNS switched 2026-12-10: `www` CNAME → `roundangle.github.io`, apex A → 185.199.108–111.153;
+      Google Workspace MX/SPF untouched (no DKIM/DMARC records exist yet). Pre-switch backup kept outside the repo.
+- [x] HTTPS enforced; roundangle.tv redirects to https://www.roundangle.tv
 - [ ] Check that email still sends and receives after the DNS change
-- [ ] Cancel Squarespace, but first confirm the domain isn't registered *through* Squarespace
+- [ ] Cancel Squarespace after a few days on GitHub (domain is at GoDaddy, not Squarespace)
+- [ ] After cancelling, delete the Squarespace verification CNAME `ozh9if2lppni9coehfl4` at GoDaddy
+- [ ] Optional: add DKIM and DMARC for Google Workspace email
 
 ## Content follow-ups (optional)
 
