@@ -102,6 +102,10 @@ URLs match the old Squarespace site: `/projects/`, `/<slug>/` per project, `/abo
 - Remote shells may not be allowed to delete files in the folder, and `build.py` clears
   `_site/` on each build. If a build fails with "Operation not permitted", build in a
   scratch copy to test, and let Andrew rebuild locally.
+- If the live site shows the README in a Jekyll theme, the repo's Pages source has slipped
+  back to "Deploy from a branch". GitHub's own "pages build and deployment" then races the
+  "Deploy site" workflow and can overwrite it (happened 2026-12-11). Fix: Settings → Pages →
+  Source: GitHub Actions (ignore the Jekyll/Static HTML starter templates), then redeploy.
 - `width`/`height` on images come from Squarespace's original size scaled to 1500 wide.
   Only the aspect ratio matters; they're there to prevent layout shift.
 
