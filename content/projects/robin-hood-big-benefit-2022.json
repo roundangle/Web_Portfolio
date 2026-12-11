@@ -10,6 +10,11 @@
       "height": 766
     },
     {
+      "type": "video",
+      "embed": "https://framerate.tv/embed/a23b2cee-d4fa-4695-8e55-c015da478e4d?primary_color=%23ffffff&track_color=%23ffffff&theme=minimal&wmode=opaque",
+      "aspect": "1280/653"
+    },
+    {
       "type": "image",
       "src": "assets/img/projects/robin-hood-big-benefit-2022/003_RHBB22_0009.webp",
       "width": 1500,

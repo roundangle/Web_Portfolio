@@ -29,7 +29,11 @@ Status log for moving www.roundangle.tv off Squarespace. Update it as steps are 
 
 ## Content follow-ups (optional)
 
-- Robin Hood 2022/2023/2024 lost their Vimeo videos; re-add them as framerate.tv embeds if wanted
+- Robin Hood 2022/2023/2024 lost their Vimeo videos. On 2026-12-11 `rhbb22 0001` (2022, 2nd item)
+  and `rhbb23 web 0024` (2023, after photo Web_0023) were added from FrameRate. Still empty, waiting
+  on FrameRate uploads: 4 spots on 2022 (original slots 6, 13–15), 3 on 2023 (near photos 0014,
+  0017, 0042–0044), 2 on 2024 (near photos 0054/0055 and 0062). Gaps in the `NNN_` image prefixes
+  show where each one sat.
 - YouTube embeds remain on Super Bowl LI (1) and Super Bowl LIII (2)
 - Robin Hood 2022 credits: the link reads `DAPPER PRODUCTION` with the `S` outside the link
 - Smashing Pumpkins description has a doubled apostrophe: "creator'’ content"

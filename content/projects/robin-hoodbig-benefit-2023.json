@@ -115,6 +115,11 @@
       "height": 750
     },
     {
+      "type": "video",
+      "embed": "https://framerate.tv/embed/80b15de2-6a65-4c16-9f37-bd8d7dbba8d9?primary_color=%23ffffff&track_color=%23ffffff&theme=minimal&wmode=opaque",
+      "aspect": "1280/640"
+    },
+    {
       "type": "image",
       "src": "assets/img/projects/robin-hoodbig-benefit-2023/022_RHBB23_Web_0026.webp",
       "width": 1500,
