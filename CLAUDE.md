@@ -19,6 +19,7 @@ that he can maintain it without you.
 python3 build.py --serve              # build _site/ and preview at http://localhost:8000
 python3 build.py                      # build only
 python3 build.py --base /repo         # links prefixed for username.github.io/repo
+python3 tools/add_project.py _IMPORT/<Folder> [--dry-run]   # new project from photos/movies/Text.txt
 python3 tools/import_squarespace.py   # re-pull from Squarespace (see warnings below)
 ```
 
@@ -110,6 +111,17 @@ URLs match the old Squarespace site: `/projects/`, `/<slug>/` per project, `/abo
   Only the aspect ratio matters; they're there to prevent layout shift.
 
 ## When adding a project
+
+The usual route is `tools/add_project.py` (README "Adding a project"): Andrew drops photos,
+movies, `thumb.*` and `Text.txt` in `_IMPORT/<Folder>/`; run it with `--dry-run` first and
+show him the order. It uploads movies through the FrameRate API (https://api.framerate.tv/v1,
+docs at framerate.tv/developers, sign-in needed), publishes them into a library folder named
+after the import folder, and writes the page. The token lives in the macOS Keychain (service
+`framerate-api`): never print it, echo it or write it to a file. The `Text.txt` → HTML step is a
+draft: proofread it (em dashes, italic album/show titles, grammar) and ask before rewording.
+`_IMPORT/_Complete/` holds finished imports, `_IMPORT/_Not_Yet/` future ones.
+
+By hand:
 
 1. Put WebP images in `assets/img/projects/<slug>/` and choose a `thumb` image.
 2. Create `content/projects/<slug>.json` (follow an existing one) and `<slug>.html`

@@ -4,3 +4,4 @@ __pycache__/
 *.part
 .DS_Store
 _IMPORT/
+.env
