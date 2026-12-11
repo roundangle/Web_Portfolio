@@ -119,7 +119,9 @@ docs at framerate.tv/developers, sign-in needed), publishes them into a library 
 after the import folder, and writes the page. The token lives in the macOS Keychain (service
 `framerate-api`): never print it, echo it or write it to a file. The `Text.txt` → HTML step is a
 draft: proofread it (em dashes, italic album/show titles, grammar) and ask before rewording.
-`_IMPORT/_Complete/` holds finished imports, `_IMPORT/_Not_Yet/` future ones.
+`_IMPORT/_Complete/` holds finished imports. **Never import, convert or upload anything in
+`_IMPORT/_Not_Yet/`** (Andrew's rule, 2026-12-11; the script refuses it too). He moves a
+folder up into `_IMPORT/` when it's ready.
 
 By hand:
 

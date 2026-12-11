@@ -56,7 +56,8 @@ Then `python3 build.py --serve` to check, commit, and push.
 
 ## Adding a project
 
-Put everything for the project in one folder under `_IMPORT/` (ignored by git):
+Put everything for the project in one folder under `_IMPORT/` (ignored by git). Folders
+still in `_IMPORT/_Not_Yet/` are never imported; move one up into `_IMPORT/` when it's ready.
 
 ```
 _IMPORT/My-Project-2027/

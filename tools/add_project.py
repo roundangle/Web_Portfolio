@@ -289,6 +289,9 @@ def main() -> None:
     src = args.folder.resolve()
     if not src.is_dir():
         sys.exit(f"No such folder: {args.folder}")
+    if any(part.lower() == "_not_yet" for part in src.parts):
+        sys.exit("That folder is in _IMPORT/_Not_Yet, which is never imported. "
+                 "Move it up into _IMPORT/ when it's ready.")
     slug = args.slug or re.sub(r"[^a-z0-9]+", "-", src.name.lower()).strip("-")
     json_path = ROOT / "content/projects" / f"{slug}.json"
     html_path = json_path.with_suffix(".html")
