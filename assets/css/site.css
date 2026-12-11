@@ -106,6 +106,7 @@ main { padding-top: 32px; }
 }
 .project-title { font-size: 28.8px; line-height: 1.15; margin-bottom: 14px; }
 .project-description em { font-style: italic; }
+.project-description .credit { color: var(--yellow); } /* collaborator name with no link */
 .image-list .media { margin-bottom: 8px; }
 .media img { width: 100%; }
 .media figcaption { font-size: 13px; color: rgba(255, 255, 255, .7); padding: 4px 0 8px; }

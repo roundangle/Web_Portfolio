@@ -118,5 +118,7 @@ URLs match the old Squarespace site: `/projects/`, `/<slug>/` per project, `/abo
    <p><em>collaboration</em><br><a target="_blank" href="https://…">NAME IN CAPS</a>—Role | Role<br>…</p>
    <p></p>
    ```
+   A collaborator with no link goes in `<span class="credit">NAME</span>` so it is still
+   yellow like the linked names.
 3. Add the slug to `content/projects.json`. The newest projects go first.
 4. `python3 build.py --serve`, check the page and grid, then commit.
